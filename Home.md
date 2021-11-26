@@ -4,3 +4,5 @@ Since **PoNPs** was written for all-solid-state systems, charge carriers are her
 **PoNPs** was written by Kazuaki Toyoura. Dr. Katsuhiro Ueno has great contribution to the code development with many bug reports and fruitful discussions based on electrochemistry and defect chemistry. The following paper is referred for writing this code, and several advanced features are newly added in **PoNPs**.
 
 T. R. Brumleve and R. P. Buck, Numerical solution of the Nernst-Planck and Poisson equation system with applications to membrane electrochemistry and solid state physics, Journal of Electroanalytical Chemistry and Interfacial Electrochemistry 90, 1-31 (1978).
+
+
