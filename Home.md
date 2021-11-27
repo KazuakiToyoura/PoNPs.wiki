@@ -59,3 +59,11 @@ All input files have to be prepared in the csv format. The last three are option
 
 **Bode.pdf**: Bode diagram (Output only for impedance simulations)
 
+## Usage
+Type the following command at the directory with the required six files (+ optional files).
+
+Default names (comp.csv, defect.csv, layer.csv, reaction.csv, conc.csv, efield.csv) can be skipped.
+
+`python ponps.py --comp comp.csv --defect defect.csv --layer layer.csv --reaction reaction.csv --conc conc.csv --efield efield.csv`
+
+
