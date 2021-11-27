@@ -6,6 +6,10 @@ Since **PoNPs** was written for all-solid-state systems, charge carriers are her
 T. R. Brumleve and R. P. Buck, Numerical solution of the Nernst-Planck and Poisson equation system with applications to membrane electrochemistry and solid state physics, Journal of Electroanalytical Chemistry and Interfacial Electrochemistry 90, 1-31 (1978).
 
 
-
-
 ![PoNPs_image1](https://user-images.githubusercontent.com/93914342/143585220-3ca84206-21a6-49ce-a096-33890d899cf2.png)
+
+
+# Documentation
+## Programming language
+Python 3.x (installed through [anaconda](https://www.anaconda.com/products/individual))
+Imported modules in PoNPs: numpy, scipy, matplotlib, argparse, copy, datetime, os, sys
