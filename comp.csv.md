@@ -76,8 +76,8 @@ Even if the frequency file is specified by _mkFreqGrid_, this item cannot be ski
 Total number of frequencies. Even if freqGrid.csv is specified by _mkFreqGrid_, this item cannot be skipped.
 
 ## File example
-`<pre>#Basic setting
-
+<pre>
+#Basic setting
 #calcType,temperature[K],I[A/cm2],n_print,n_figs
 impedance,773.15,0.1,100,10
 #Setting for Newton-Raphson method
@@ -88,4 +88,5 @@ impedance,773.15,0.1,100,10
 auto,auto,auto,1000,10
 #Setting for impedance spectroscopy
 #delta_I[A/cm2],mkFreqGrid,freq_max[Hz],freq_min[Hz],n_freqSteps
-0.001,auto,1.0e+9,1.0e-6,150</pre>`
+0.001,auto,1.0e+9,1.0e-6,150
+</pre>
