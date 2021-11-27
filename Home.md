@@ -12,4 +12,26 @@ T. R. Brumleve and R. P. Buck, Numerical solution of the Nernst-Planck and Poiss
 # Documentation
 ## Programming language
 Python 3.x (installed through [anaconda](https://www.anaconda.com/products/individual))
+
 Imported modules in PoNPs: numpy, scipy, matplotlib, argparse, copy, datetime, os, sys
+
+## Input files
+All input files have to be prepared in the csv format. The last three are optional.
+
+comp.csv: Computational conditions
+
+**defect.csv**: Information on all defect species
+
+**layer.csv**: Information on all layers in a system
+
+**reaction.csv**: Information on all interlayer and intralayer reactions
+
+**conc.csv**: Initial profiles of all defect species
+
+**efield.csv**: Initial profiles of electric field
+
+**spaceGrid_layerID.csv** (optional): Space grid intervals in a layer (File name is specified for each layer in layer.csv.)
+
+**timeGrid.csv** (optional): Information on the time grid (File name is specified in comp.csv.)
+
+**freqGrid.csv** (optional): Information on the frequency for impedance spectroscopy (File name is specified in comp.csv.)
