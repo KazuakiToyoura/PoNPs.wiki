@@ -21,7 +21,7 @@ Just download [all files](https://github.com/KazuakiToyoura/PoNPs) in your prefe
 ## Input files
 All input files have to be prepared in the csv format. The last three are optional.
 
-[comp.csv](comp.csv): Computational conditions
+[**comp.csv**](comp.csv): Computational conditions
 
 **defect.csv**: Information on all defect species
 
