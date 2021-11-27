@@ -15,6 +15,9 @@ Python 3.x (installed through [anaconda](https://www.anaconda.com/products/indiv
 
 Imported modules in PoNPs: numpy, scipy, matplotlib, argparse, copy, datetime, os, sys
 
+## Installation
+Just download [all files](https://github.com/KazuakiToyoura/PoNPs) in your preferred directory.
+
 ## Input files
 All input files have to be prepared in the csv format. The last three are optional.
 
@@ -66,4 +69,12 @@ Default names (comp.csv, defect.csv, layer.csv, reaction.csv, conc.csv, efield.c
 
 `python ponps.py --comp comp.csv --defect defect.csv --layer layer.csv --reaction reaction.csv --conc conc.csv --efield efield.csv`
 
+## Author
+Kazuaki Toyoura, PhD., Department of Mater. Sci. & Eng., Kyoto Univ.
+
+## Collaborator
+Katsuhiro Ueno, PhD., Department of Mater. Sci. & Eng., Kyoto Univ.
+
+## License
+PoNPs is under [BSD 3-Clause License](https://opensource.org/licenses/BSD-3-Clause)
 
