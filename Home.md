@@ -18,7 +18,7 @@ Imported modules in PoNPs: numpy, scipy, matplotlib, argparse, copy, datetime, o
 ## Input files
 All input files have to be prepared in the csv format. The last three are optional.
 
-comp.csv: Computational conditions
+**comp.csv**: Computational conditions
 
 **defect.csv**: Information on all defect species
 
@@ -30,8 +30,32 @@ comp.csv: Computational conditions
 
 **efield.csv**: Initial profiles of electric field
 
-**spaceGrid_layerID.csv** (optional): Space grid intervals in a layer (File name is specified for each layer in layer.csv.)
+**spaceGrid_[layerID].csv** (optional): Space grid intervals in a layer (File name is specified for each layer in layer.csv.)
 
 **timeGrid.csv** (optional): Information on the time grid (File name is specified in comp.csv.)
 
 **freqGrid.csv** (optional): Information on the frequency for impedance spectroscopy (File name is specified in comp.csv.)
+
+## Output files
+**conc_fin.csv**: Final profiles of all defect species (Please use this file as conc.csv for continuation.)
+
+**efield_fin.csv**: Final profiles of electric field (Please use this file as conc.csv for continuation.)
+
+**voltage_profile.csv**: Time dependence of voltage between both ends
+
+**phi_profile.csv**: Time dependence of electric potential profile
+
+**conc[defectID]_profile.csv**: Time dependence of concentration profile of each defect species
+
+**partialI[defectID]_profile.csv**: The profile of partial current for each defect species
+
+**impedance.csv**: Information on impedance spectrum (Output only for impedance simulations)
+
+**profile_[timeStep].pdf**: Figures for the profiles of defect concentrations and electric potential at selected time steps. The x axis is shown in the length scale, cm.
+
+**profile_xid_[timeStep].pdf**: Same information on profile_timeStep.pdf. The x axis is shown by space grid id.
+
+**impedance.pdf**: Nyquist plot (Output only for impedance simulations)
+
+**Bode.pdf**: Bode diagram (Output only for impedance simulations)
+
