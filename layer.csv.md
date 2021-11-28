@@ -1,4 +1,3 @@
-# layer.csv
 The input file for the information on layers in the csv format. New line for different layers. “#” denotes comment lines.
 
 ### layerName:
