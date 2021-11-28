@@ -1,10 +1,15 @@
 # reaction.csv
 This file contains information on all intra-layer and inter-layer reactions in a given system.
 Intra-layer reaction _r_ is expressed by set <b>&alpha;</b><sub>_r_</sub> of stoichiometric coefficients of all defects {&alpha;<sub>_ir_</sub>} (_i_ = 1, 2, …, _ndef_), where _ndef_ is the number of defect species. In the present definition, reactants have a negative stoichiometric coefficient, while products have a positive coefficient. The reaction rate is assumed to be proportional to the Gibbs energy change of the reaction _r_, &Delta;_G<sub>r</sub>_, under the linear response approximation, expressed as follows:
-	[∂ci/∂t]r = –irkintra,rGr/RT = – irkintra,r iir"  ̃i(x,t)/RT
-= –irkintra,r ( G0r + iir( RTln(ci(x,t)/[mol/cm3]) + ziF ) ) / RT,
-	(R: J/mol·K, T: K, G: J/mol,ci: mol/cm3, kintra,r: mol/cm3·s, F: C/mol, : V)
-where kintra,r is the reaction rate, "  ̃i and i are the electrochemical potential and chemical potential of defect i, respectively. G0r is the standard Gibbs energy change of reaction r, which is specified in kJ/mol in reaction.csv. For an intra-layer reaction, the electrochemical potential is equivalent to the chemical potential, because the reaction proceeds within single space elements at the same electric potential .
+
+[∂_c<sub>i</sub>_/∂_t_]<sub>_r_</sub> = –&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub>&Delta;G<sub>_r_</sub>/_RT_ 
+                                      = –&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub>&Sigma;<sub>_i_</sub>&alpha;<sub>_ir_</sub>&mu;&tilde;<sub>_i_</sub>(_x_,_t_)/_RT_
+                                      = –&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub>( &Delta;_G_<sup>0</sup><sub>_r_</sub> + &Sigma;<sub>_i_</sub>&alpha;<sub>_ir_</sub>( _RT_ ln(_c<sub>i</sub>_(_x_,_t_)/[mol/cm<sup>3</sup>]) + _z<sub>i</sub>F_&phi; ) )/_RT_,
+
+(_R_: J/mol·K, _T_: K, &Delta;G: J/mol, _c<sub>i</sub>_: mol/cm<sup>3</sup>, _k_<sub>intra,_r_</sub>: mol/cm<sup>3</sup>·s, _F_: C/mol, &phi;: V)
+
+where _k_<sub>intra,_r_</sub> is the reaction rate, &mu;&tilde;<sub>_i_</sub> and &mu;<sub>_i_</sub> are the electrochemical potential and chemical potential of defect _i_, respectively. &Delta;_G_<sup>0</sup><sub>_r_</sub> is the standard Gibbs energy change of reaction _r_, which is specified in **kJ/mol** in reaction.csv. For an intra-layer reaction, the electrochemical potential is equivalent to the chemical potential, because the reaction proceeds within single space elements at the same electric potential &phi;.
+
 For an inter-layer reaction, the reactants and products can exist in the left and right layers to the interface. Therefore, the stoichiometric coefficients should be defined for both left and right layers, which are given as jr = {ilr} (i = 1, 2, … , n, l = lj and lj+1). As a result, the flux of defect i on the layer l side by reaction r, fijlr, is given by a similar equation to the above one,
 fijlr(x,t) = –ilrkinter,r ( G0r + i, j’=j,j+1ilj’r( RTln(cij’/[mol/cm3]) + ziFj’ ) ) / RT.
 Note that the unit of kinter,r, mol/cm2·s, is different from that of kintra,r, mol/cm3·s.
