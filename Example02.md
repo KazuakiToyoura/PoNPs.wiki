@@ -31,7 +31,9 @@ Proton (H), Oxygen vacancy (VO), hole (h)
   Initial conditions: Use the steady state in Example01
 
 * **Input2-_n_elem_**
+
   _n_elem_: 101, 201
+  
   _I_: 300 mA
 
   Initial conditions: Use the steady states in Example01
