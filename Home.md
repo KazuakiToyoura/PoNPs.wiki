@@ -16,7 +16,7 @@ Python 3.x (installed through [anaconda](https://www.anaconda.com/products/indiv
 Imported modules in PoNPs: numpy, scipy, matplotlib, argparse, copy, datetime, os, sys
 
 ## Installation
-Just download [all files](https://github.com/KazuakiToyoura/PoNPs) in your preferred directory.
+Just download all files in [the PoNPs repository](https://github.com/KazuakiToyoura/PoNPs) to your preferred directory.
 
 ## Input files
 All input files have to be prepared in the csv format. The last three are optional.
@@ -70,31 +70,31 @@ Default names (comp.csv, defect.csv, layer.csv, reaction.csv, conc.csv, efield.c
 `python [PONPS_DIR]/ponps.py --comp comp.csv --defect defect.csv --layer layer.csv --reaction reaction.csv --conc conc.csv --efield efield.csv`
 
 ## Simulation examples
-* ### Example01
+* ### [Example01](Example01)
   A steady state under the open circuit condition (Fuel cell)
 
-* ### Example02
+* ### [Example02](Example02)
   A steady state under a constant current condition (Fuel cell)
 
-* ### Example03
+* ### [Example03](Example03)
   Current interrupt measurement (Fuel cell)
 
-* ### Example04
+* ### [Example04](Example04)
   Impedance spectroscopy (Fuel cell)
 
-* ### Example05
+* ### [Example05](Example05)
   Impedance spectroscopy of symmetric cells (Fuel electrode & Air electrode in fuel cell)
 
-* ### Example06
+* ### [Example06](Example06)
   A steady state and impedance spectroscopy in a two-layer cell with blocking layer (Fuel cell) 
 
-* ### Example07
+* ### [Example07](Example07)
   Symmetry cell of air electrodes in fuel cells under constant current conditions
 
-* ### Example08
+* ### [Example08](Example08)
   Symmetry cell of fuel electrodes in fuel cells under constant current conditions
 
-* ### Example09
+* ### [Example09](Example09)
   Fuel cell of fuel electrodes under constant current conditions
 
 ## Theoretical background
