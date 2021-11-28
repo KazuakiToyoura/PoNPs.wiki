@@ -25,15 +25,15 @@ ID of left layer for an inter-layer reaction. Or layer ID for an intra-layer rea
 ### layer_id_R:
 ID of right layer for an inter-layer reaction. Or layer ID for an intra-layer reaction, i.e., _layer_id_R_ = _layer_id_L_.
 
-### stoichCoeff_L {&alpha;<sub>_i_L</sub>}:
+### stoichCoeff_L {&alpha;<sub>_i_</sub><sub>L</sub>}:
 The set of stoichiometric coefficients of all defects in the left layer for an inter-layer reaction.
 
 The set of stoichiometric coefficients in the layer for an intra-layer reaction.
 
-### stoichCoeff_R {&alpha;<sub>_i_R</sub>}:
+### stoichCoeff_R {&alpha;<sub>_i_</sub><sub>R</sub>}:
 The set of stoichiometric coefficients of all defects in the right layer for an inter-layer reaction.
 
-The set of stoichiometric coefficients in the layer for an intra-layer reaction, i.e., {&alpha;<sub>_i_R</sub>} = {&alpha;<sub>_i_L</sub>}.
+The set of stoichiometric coefficients in the layer for an intra-layer reaction, i.e., {&alpha;<sub>_i_</sub><sub>R</sub>} = {&alpha;<sub>_i_</sub><sub>L</sub>}.
 
 ### _k_ [mol/cm<sup>2</sup>s]:
 The reaction rate constant.
