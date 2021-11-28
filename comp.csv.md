@@ -1,4 +1,3 @@
-# comp.csv
 Input file for computational conditions.
 Four lines are required in the csv format.
 Five items in each line. 
