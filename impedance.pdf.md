@@ -1,1 +1,1 @@
-impedance.pdf and Bode.pdf are the figures of Nyquist plot and Bode diagram, respectively. These two files are output only for impedance simulations.
+Figure of Nyquist plot in the pdf format. This file is output only for impedance simulations.
