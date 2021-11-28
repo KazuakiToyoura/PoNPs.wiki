@@ -1,1 +1,1 @@
-Electric field profile in the final state.
+Electric field profile in the final state. The file format is the same as that in efield.csv. The time-evolution simulation can continue by using this file as efield.csv. The input file efield.csv for impedance simulations have to be the efield_fin.csv corresponding to the steady state at a constant current _I_ without current perturbation &delta;_I_.
