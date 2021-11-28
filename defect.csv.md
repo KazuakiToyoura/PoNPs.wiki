@@ -1,4 +1,3 @@
-# defect.csv
 Input file for information on defect species (charge carriers) in the csv format. New line for different defect species. “#” denotes comment lines. Immobile defect species are not necessary, even if it is necessary for charge compensation in the system.
 ### DefectName:
 Name of defect species.
