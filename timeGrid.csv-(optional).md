@@ -1,4 +1,4 @@
-The input file for the information on the time grid. Put the time grid [s] at every time step separated by comma (the csv format). The number of items have to be equal to the number of time step specified in comp.csv.
+The input file for the information on the time grid. Put the time grid [s] at every time step separated by comma (the csv format). The number of items have to be equal to the number of time step specified in comp.csv. “#” denotes comment lines. 
 
 ## File example
 <pre>
