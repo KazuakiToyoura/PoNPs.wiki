@@ -22,11 +22,17 @@ Proton (H), Oxygen vacancy (VO), hole (h)
 101 or 201
 
 ### Input examples
-* Input1-_n_elem_ (_n_elem_: 101): _I_ = 100 mA
+* **Input1-_n_elem_**
 
-  Initial conditions: Use the steady states in Example01
+   _n_elem_: 101
+  
+  _I_ : 100 mA
 
-* Input2-n_elem (n_elem: 101, 201): _I_ = 300 mA
+  Initial conditions: Use the steady state in Example01
+
+* **Input2-_n_elem_**
+  _n_elem_: 101, 201
+  _I_: 300 mA
 
   Initial conditions: Use the steady states in Example01
   
