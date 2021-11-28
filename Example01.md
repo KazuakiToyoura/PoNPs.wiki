@@ -27,7 +27,7 @@ zero [V/cm] at all positions
 ### Input examples:
 Three types of initial defect concentration profiles
 
-* Input1-_n_elem_:
+* **Input1-_n_elem_**
 
   Initial defect concentrations are constant at _c_<sub>L</sub> (same as the fuel electrode side)
 
@@ -35,7 +35,7 @@ Three types of initial defect concentration profiles
 
   Converged successfully by using the criterion based on the change in cell voltage.
 
-* Input2-_n_elem_:
+* **Input2-_n_elem_**
 
   Initial defect concentrations are constant at _c_<sub>R</sub> (same as the air electrode side)
 
@@ -43,7 +43,7 @@ Three types of initial defect concentration profiles
 
   If the lower bound of hole concentration is set to 1.0E-20 in defect.csv, the same steady state as that of input1 can be obtained.
 
-* Input 3-_n_elem_:
+* **Input 3-_n_elem_**
 
   Initial defect concentrations are interpolated using _c_<sub>L</sub> and _c_<sub>R</sub>.
 
