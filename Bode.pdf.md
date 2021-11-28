@@ -1,0 +1,1 @@
+Figure of Bode diagram in the pdf format. This file is output only for impedance simulations.
