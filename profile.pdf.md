@@ -1,0 +1,1 @@
+Figures of calculated profiles of defect concentrations and electric potentials, which are output _n_figs_-times during the simulation. _n_figs_ is specified in comp.csv. The _x_ axis corresponds to the distance from the left end [cm] in profile_[_timeStep_].pdf and to the space element id in profile_xid_[_timeStep_].pdf.
