@@ -33,11 +33,11 @@ All input files have to be prepared in the csv format. The last three are option
 
 [**efield.csv**](efield.csv): Initial profiles of electric field
 
-[**spaceGrid_[layerID].csv**](spaceGrid.csv) (optional): Space grid intervals in a layer (File name is specified for each layer in layer.csv.)
+[**spaceGrid_[layerID].csv**](spaceGrid.csv (optional)) (optional): Space grid intervals in a layer (File name is specified for each layer in layer.csv.)
 
-[**timeGrid.csv**](timeGrid.csv) (optional): Information on the time grid (File name is specified in comp.csv.)
+[**timeGrid.csv**](timeGrid.csv (optional)) (optional): Information on the time grid (File name is specified in comp.csv.)
 
-[**freqGrid.csv**](freqGrid.csv) (optional): Information on the frequency for impedance spectroscopy (File name is specified in comp.csv.)
+[**freqGrid.csv**](freqGrid.csv (optional)) (optional): Information on the frequency for impedance spectroscopy (File name is specified in comp.csv.)
 
 ## Output files
 [**conc_fin.csv**](conc_fin.csv): Final profiles of all defect species (Please use this file as conc.csv for continuation.)
