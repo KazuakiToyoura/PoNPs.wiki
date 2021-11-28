@@ -67,7 +67,42 @@ Type the following command at the directory with the required six files (+ optio
 
 Default names (comp.csv, defect.csv, layer.csv, reaction.csv, conc.csv, efield.csv) can be skipped.
 
-`python ponps.py --comp comp.csv --defect defect.csv --layer layer.csv --reaction reaction.csv --conc conc.csv --efield efield.csv`
+`python [PONPS_DIR]/ponps.py --comp comp.csv --defect defect.csv --layer layer.csv --reaction reaction.csv --conc conc.csv --efield efield.csv`
+
+## Simulation examples
+* ### Example01
+  A steady state under the open circuit condition (Fuel cell)
+
+* ### Example02
+  A steady state under a constant current condition (Fuel cell)
+
+* ### Example03
+  Current interrupt measurement (Fuel cell)
+
+* ### Example04
+  Impedance spectroscopy (Fuel cell)
+
+* ### Example05
+  Impedance spectroscopy of symmetric cells (Fuel electrode & Air electrode in fuel cell)
+
+* ### Example06
+  A steady state and impedance spectroscopy in a two-layer cell with blocking layer (Fuel cell) 
+
+* ### Example07
+  Symmetry cell of air electrodes in fuel cells under constant current conditions
+
+* ### Example08
+  Symmetry cell of fuel electrodes in fuel cells under constant current conditions
+
+* ### Example09
+  Fuel cell of fuel electrodes under constant current conditions
+
+## Theoretical background
+* ### Governing equations
+* ### Space grid and variable definitions
+* ### Time grid
+* ### Solution of PNP equations
+* ### Impedance spectroscopy
 
 ## Author
 Kazuaki Toyoura, PhD., Department of Mater. Sci. & Eng., Kyoto Univ.
