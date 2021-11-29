@@ -25,6 +25,6 @@ Oxygen vacancy (VO), hole (h) in AIR
 
 ### Input examples
 * **Input1-4**:
+
   Constant current (_I_): 0, 10, 50, and 100 mA
 
-  _dt_max_ is set to 1e+3.
