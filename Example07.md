@@ -27,4 +27,4 @@ Oxygen vacancy (VO), hole (h) in AIR
 * **Input1-4**:
   Constant current (_I_): 0, 10, 50, and 100 mA
 
-  *dt_max is set to 1e+3.
+  _dt_max_ is set to 1e+3.
