@@ -28,6 +28,7 @@ Proton (H), Oxygen vacancy (VO), electron (e) in FUEL
 
 ### Input examples
 * **Input1-4**:
+
   Constant current (_I_): 0, 10, 50, and 100 mA
 
   _dt_max_ is set to 1e+3.
