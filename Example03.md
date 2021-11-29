@@ -3,14 +3,14 @@ Current interrupt measurement
 ### System:
 RES_L | LYTE | RES_R
 
-### Layer:
-Single layer electrolyte (LYTE)
-
 ### Left reservoir:
 Fuel electrode (RES_L)
 
 ### Right reservoir:
 Air electrode (RES_R)
+
+### Layer:
+Single layer electrolyte (LYTE)
 
 ### Defect species:
 Proton (H), Oxygen vacancy (VO), hole (h)
@@ -24,9 +24,9 @@ Proton (H), Oxygen vacancy (VO), hole (h)
 ### Input examples
 * **Input1-101**:
 
-Initial conditions are same as Example02 input1-101 (_I_ = 100 mA --> 0 mA)
+  Initial conditions are same as Example02 input1-101 (_I_ = 100 mA --> 0 mA)
 
 * **Input2-201**:
 
-Initial conditions are same as Example02 input2-201 (_I_ = 300 mA --> 0 mA)
+  Initial conditions are same as Example02 input2-201 (_I_ = 300 mA --> 0 mA)
 
