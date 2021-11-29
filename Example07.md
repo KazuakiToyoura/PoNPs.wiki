@@ -4,7 +4,7 @@ Symmetry cell of air electrodes under constant current conditions
 RES_L | AIR | LYTE | AIR | RES_R
 
 ### Reservoirs:
-Reaction of O2, VO, and hole on the interface between RES and AIR.
+Reaction of O2, VO, and hole occurs on the interface between RES and AIR.
 *The reaction does not occur in AIR.
 
 ### Layers:
