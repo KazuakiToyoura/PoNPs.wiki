@@ -3,14 +3,14 @@ A steady state under the open circuit condition
 ### System:
 Fuel cell: RES_L | LYTE | RES_R
 
-### Layer:
-Single layer electrolyte (LYTE)
-
 ### Left reservoir:
 fuel electrode (RES_L)
 
 ### Right reservoir:
 air electrode (RES_R)
+
+### Layer:
+Single layer electrolyte (LYTE)
 
 ### Defect species:
 Proton (H), Oxygen vacancy (VO), hole (h) (& immobile dopants)
