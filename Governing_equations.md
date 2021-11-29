@@ -2,9 +2,9 @@
 
 * _f<sub>i</sub>_(_x_,_t_) = –_D<sub>i</sub>_[&part;_c<sub>i</sub>_(_x_,_t_)/&part;_x_ – _z<sub>i</sub>c<sub>i</sub>_(_x_,_t_)(_F_/_RT_)_E_(_x_,_t_)] &emsp;&emsp;&emsp;&emsp;(1)
 
-* &part;_c_<sub>_i_</sub>(_x_,_t_)/&part;_t_ = –&part;_f<sub>i</sub>_(_x_,_t_)/&part;_x_ + &Sigma;<sub>_r_</sub>[&part;_c_<sub>_i_</sub>(_x_,_t_)/&part;_t_]<sub>react,_r_</sub>&emsp;&emsp;&emsp;&emsp;(2)
+* &part;_c_<sub>_i_</sub>(_x_,_t_)/&part;_t_ = –&part;_f<sub>i</sub>_(_x_,_t_)/&part;_x_ + &Sigma;<sub>_r_</sub>[&part;_c_<sub>_i_</sub>(_x_,_t_)/&part;_t_]<sub>_r_</sub>&emsp;&emsp;&emsp;&emsp;(2)
 
-* &part;_E_(_x_,_t_)/&part;_x_ = (4π/&epsilon;)&rho;(x,t) = (4π/&epsilon;)&Sigma;_<sub>i</sub>z<sub>i</sub>c<sub>i</sub>_(_x_,_t_)&emsp;&emsp;&emsp;&emsp;(3)
+* &part;_E_(_x_,_t_)/&part;_x_ = (4π/&epsilon;)&rho;(_x_,_t_) = (4π/&epsilon;)&Sigma;_<sub>i</sub>z<sub>i</sub>c<sub>i</sub>_(_x_,_t_)&emsp;&emsp;&emsp;&emsp;(3)
 
 where _f<sub>i</sub>_(_x_,_t_) and _c<sub>i</sub>_(_x_,_t_) are the flux and concentration of defect _i_ at position _x_ and time _t_, respectively. _D<sub>i</sub>_ and _z<sub>i</sub>_ are the diffusion coefficient and valence of defect _i_, respectively. _E_(_x_,_t_) and &rho;(_x_,_t_) are the electric field and the charge density at position _x_ and time _t_, respectively. _F_, _R_, _T_, and &epsilon; are the Faraday constant, the gas constant, the absolute temperature, and the dielectric permittivity, respectively. The Poisson equation (Eq. (3)) is replaced by the expression of the displacement current equation for convenience, resulting in the following equation,
 
@@ -14,7 +14,7 @@ where _I_ is the total current density, which is a setting parameter in **PoNPs*
 
 * &phi;(_x_,_t_) = –∫<sub>[0,_x_]</sub>_E_(_x_,_t_)_dx_&emsp;&emsp;&emsp;&emsp;(5)
 
-As for the second term on the right hand of Eq. (2), i.e., intra-layer reaction term, an intra-layer reaction _r_ is expressed by set **&alpha;**_r_ of stoichiometric coefficients of all defect {&alpha;<sub>_ir_</sub>} (i = 1, …, _ndef_), where _ndef_ is the number of defect species. In the present definition, reactants have a negative stoichiometric coefficient, while products have a positive coefficient. The reaction rate is assumed to be proportional to the Gibbs energy change of the reaction _r_, &Delta;_G_<sub>_r_</sub>, under the linear response approximation, expressed as follows:
+As for the second term on the right hand of Eq. (2), i.e., intra-layer reaction term, an intra-layer reaction _r_ is expressed by set **&alpha;**<sub>_r_</sub> of stoichiometric coefficients of all defect {&alpha;<sub>_ir_</sub>} (i = 1, …, _n_<sub>def</sub>), where _n_<sub>def</sub> is the number of defect species. In the present definition, reactants have a negative stoichiometric coefficient, while products have a positive coefficient. The reaction rate is assumed to be proportional to the Gibbs energy change of the reaction _r_, &Delta;_G_<sub>_r_</sub>, under the linear response approximation, expressed as follows:
 
 * [&part;_c_<sub>_i_</sub>/&part;_t_]<sub>_r_</sub> = –&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub>&Delta;_G<sub>r</sub>_/_RT_ = –&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub>&Sigma;<sub>_i_</sub>alpha;<sub>_ir_</sub>&mu;&tilde;_i_(_x_,_t_) / _RT_ = ––&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub> ( &Delta;_G<sup>0</sup><sub>r</sub>_ + &Sigma;<sub>_i_</sub>alpha;<sub>_ir_</sub>( _RT_ln(_c_<sub>_i_</sub>(_x_,_t_)/[mol/cm<sup>3</sup>]) + _z<sub>i</sub>F_&phi;(_x_,_t_) ) ) / _RT_&emsp;&emsp;&emsp;&emsp;(6)
 
