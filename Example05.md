@@ -1,4 +1,4 @@
-Impedance spectroscopy of symmetric cells
+Impedance spectroscopy of symmetric cells (Fuel cell)
 
 ### System:
 RES_L | LYTE | RES_R
