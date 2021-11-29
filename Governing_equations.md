@@ -1,7 +1,11 @@
-The PoNPs code is a numerical simulator for the one-dimensional Poisson-Nernst-Planck (1D-PNP) systems. This program numerically solves the 1D-PNP equations, to acquire the time dependences of defect concentrations and electric potentials. The governing equations are the Nernst-Planck equation, the continuity equation, and Poisson’s equations as follows:
-fi(x,t) = –Di[∂ci(x,t)/∂x – zici(x,t)(F/RT)E(x,t)],					(1)
-	∂ci(x,t)/∂t = –∂fi(x,t)/∂x + r[∂ci(x,t)/∂t]react,r,					(2)
-	∂E(x,t)/∂x = (4π/)(x,t) = (4π/)izici(x,t),					(3)
+**PoNPs** is a numerical simulator for the one-dimensional Poisson-Nernst-Planck (1D-PNP) systems. This program numerically solves the 1D-PNP equations, to acquire the time dependences of defect concentration profiles and electric potential profile. The governing equations are the Nernst-Planck equation, the continuity equation, and Poisson’s equations as follows:
+
+*   _f<sub>i</sub>_(_x_,_t_) = –_D<sub>i</sub>_[&part;_c<sub>i</sub>_(_x_,_t_)/&part;_x_ – _z<sub>i</sub>c<sub>i</sub>_(_x_,_t_)(_F_/_RT_)_E_(_x_,_t_)] &emsp;&emsp;&emsp;&emsp;(1)
+
+*   &part;_c_<sub>_i_</sub>(_x_,_t_)/&part;_t_ = –&part;_f<sub>i</sub>_(_x_,_t_)/&part;_x_ + &Sigma;<sub>_r_</sub>[&part;_c_<sub>_i_</sub>(_x_,_t_)/&part;_t_]<sub>react,_r_</sub>&emsp;&emsp;&emsp;&emsp;(2)
+
+*   &part;_E_(_x_,_t_)/&part;_x_ = (4π/&epsilon;)&rho;(x,t) = (4π/&epsilon;)&Sigma;_<sub>i</sub>z<sub>i</sub>c<sub>i</sub>_(_x_,_t_)&emsp;&emsp;&emsp;&emsp;(3)
+
 where fi(x,t) and ci(x,t) are the flux and concentration of defect i at position x and time t, respectively. Di and zi are the diffusion coefficient and valence of defect i, respectively. E(x,t) and (x,t) are the electric field and the charge density at position x and time t, respectively. F, R, T, and  are the Faraday constant, the gas constant, the absolute temperature, and the dielectric permittivity, respectively. The Poisson equation (Eq. (3)) is replaced by the expression of the displacement current equation for convenience, resulting in the following equation,
 	I = Fizifi(x,t) + (/4π)∂E(x,t)/∂t,						(4)
 where I is the total current density, which is a setting parameter in the PoNPs code. The electric potential (x,t) at position x and time t vs. that at x = 0 is given by
