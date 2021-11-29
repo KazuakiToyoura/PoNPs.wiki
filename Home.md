@@ -99,7 +99,7 @@ Default names (comp.csv, defect.csv, layer.csv, reaction.csv, conc.csv, efield.c
 
 ## Theoretical background
 * ### [Governing_equations](Governing_equations)
-* ### [Space_grid_&_variable_definitions](Space_grid_&_variable_definitions)
+* ### [Space_grid&variable_definitions](Space_grid&variable_definitions)
 * ### [Time_grid](Time_grid)
 * ### [Solution_of_PNP_equations](Solution_of_PNP_equations)
 * ### [Impedance_spectroscopy](Impedance_spectroscopy)
