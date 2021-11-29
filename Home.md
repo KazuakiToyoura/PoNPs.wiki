@@ -98,11 +98,11 @@ Default names (comp.csv, defect.csv, layer.csv, reaction.csv, conc.csv, efield.c
   Fuel cell of fuel electrodes under constant current conditions
 
 ## Theoretical background
-* ### [Governing equations](Governing equations)
-* ### [Space grid and variable definitions](Space grid and variable definitions)
-* ### [Time grid](Time grid)
-* ### [Solution of PNP equations](Solution of PNP equations)
-* ### [Impedance spectroscopy](Impedance spectroscopy)
+* ### [Governing_equations](Governing_equations)
+* ### [Space_grid_&_variable_definitions](Space_grid_&_variable_definitions)
+* ### [Time_grid](Time_grid)
+* ### [Solution_of_PNP_equations](Solution_of_PNP_equations)
+* ### [Impedance_spectroscopy](Impedance_spectroscopy)
 
 ## Author
 Kazuaki Toyoura, PhD., Department of Mater. Sci. & Eng., Kyoto Univ.
