@@ -1,0 +1,4 @@
+In **PoNPs**, the time evolution of concentration and electric field profiles governed by Eqs. (1),(2),(4) in _Governing_equations_ section is simulated by the Newton-Raphson (NR) method. See the following reference in details. The stopping criteria of the NR iterations are based on the change rates of concentrations and electric fields. The thresholds are specified in comp.csv. Sometimes, the stopping criteria are not satisfied even if the concentration and electric field profiles correctly converge, e.g., some concentrations and electric field are almost zero. In such a case, the convergence conditions can be switched to the criterion based on the change in total voltage between both ends.
+
+
+T. R. Brumleve and R. P. Buck, Numerical solution of the Nernst-Planck and Poisson equation system with applications to membrane electrochemistry and solid state physics, _Journal of Electroanalytical Chemistry and Interfacial Electrochemistry_ 90, 1-31 (1978).
