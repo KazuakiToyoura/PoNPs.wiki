@@ -14,12 +14,16 @@ where _I_ is the total current density, which is a setting parameter in **PoNPs*
 
 * &phi;(_x_,_t_) = –∫<sub>[0,_x_]</sub>_E_(_x_,_t_)_dx_&emsp;&emsp;&emsp;&emsp;(5)
 
-As for the second term on the right hand of Eq. (2), i.e., intra-layer reaction term, an intra-layer reaction _r_ is expressed by set **&alpha;**_r_ of stoichiometric coefficients of all defect {&alpha;<sub>_ir_</sub>} (i = 1, …, _ndef_), where _ndef_ is the number of defect species. In the present definition, reactants have a negative stoichiometric coefficient, while products have a positive coefficient. The reaction rate is assumed to be proportional to the Gibbs energy change of the reaction _r_, &Delta;_G_<sub>_r_<sub>, under the linear response approximation, expressed as follows:
-	[∂ci(x,t)/∂t]r = –irkintra,rGr/RT = –irkintra,r iir"  ̃i(x,t) / RT
-= –irkintra,r ( G0r + iir( RTln(ci(x,t)/[mol/cm3]) + ziF(x,t) ) ) / RT,	(6)
-	(R: J/mol·K, T: K, G0r: J/mol,ci: mol/cm3, kintra,r: mol/cm3·s)
-where kintra,r is the reaction rate, "  ̃i is the electrochemical potential of defect i. G0r is the standard Gibbs energy change of reaction r, which is specified in kJ/mol in reaction.csv. For an intra-layer reaction, the electrochemical potential is equal to the chemical potential, because the reaction proceeds within single space elements at the same electric potential (x,t).
-For an inter-layer reaction, the reactants and products can exist in the left and right layers to the interface position xj. Therefore, the stoichiometric coefficients should be defined for the left and right layers, lj and lj+1, which are given as lr = {ilr} (i = 1, 2, … , n, l = lj or lj+1). As a result, the flux of defect i by reaction r at position xj on the layer l side, fijlr, is given by a similar equation to Eq. (6),
-fijlr(x,t) = –iljrkinter,r ( G0r + i, j’=j,j+1ilj’r( RTln(cij’/[mol/cm3]) + ziFj’ ) ) / RT.		(7)
-Note that the unit of kinter,r (mol/cm2·s) is different from that of kintra,r (mol/cm3·s).
+As for the second term on the right hand of Eq. (2), i.e., intra-layer reaction term, an intra-layer reaction _r_ is expressed by set **&alpha;**_r_ of stoichiometric coefficients of all defect {&alpha;<sub>_ir_</sub>} (i = 1, …, _ndef_), where _ndef_ is the number of defect species. In the present definition, reactants have a negative stoichiometric coefficient, while products have a positive coefficient. The reaction rate is assumed to be proportional to the Gibbs energy change of the reaction _r_, &Delta;_G_<sub>_r_</sub>, under the linear response approximation, expressed as follows:
+
+* [&part;_c_<sub>_i_</sub>/&part;_t_]<sub>_r_</sub> = –&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub>&Delta;_G<sub>r</sub>_/_RT_ = –&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub>&Sigma;<sub>_i_</sub>alpha;<sub>_ir_</sub>&mu;&tilde;_i_(_x_,_t_) / _RT_ = ––&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub> ( &Delta;_G<sup>0</sup><sub>r</sub>_ + &Sigma;<sub>_i_</sub>alpha;<sub>_ir_</sub>( _RT_ln(_c_<sub>_i_</sub>(_x_,_t_)/[mol/cm<sup>3</sup>]) + _z<sub>i</sub>F_&phi;(_x_,_t_) ) ) / _RT_&emsp;&emsp;&emsp;&emsp;(6)
+
+  (_R_: J/mol·K, _T_: K, &Delta;_G<sup>0</sup><sub>r</sub>_: J/mol,_c<sub>i</sub>_: mol/cm<sup>3</sup>, _k_<sub>intra,_r_</sub>: mol/cm<sup>3</sup>·s)
+
+where _k_<sub>intra,_r_</sub> is the reaction rate, &mu;&tilde;_i_(_x_,_t_) is the electrochemical potential of defect _i_. &Delta;_G<sup>0</sup><sub>r</sub>_ is the standard Gibbs energy change of reaction _r_, which is specified in kJ/mol in reaction.csv. For an intra-layer reaction, the electrochemical potential is equal to the chemical potential, because the reaction proceeds within single space elements at the same electric potential &phi;(_x_,_t_).
+For an inter-layer reaction, the reactants and products can exist in the left and right layers to the interface position _x<sub>j</sub>_. Therefore, the stoichiometric coefficients should be defined for the left and right layers, _l<sub>j</sub>_ and _l_<sub>_j_+1</sub>, which are given as **&alpha;**<sub>_lr_</sub> = {&alpha;<sub>_ilr_</sub>} (i = 1, …, _n_, _l_ = _l<sub>j</sub>_ or _l_<sub>_j_+1</sub>). As a result, the flux of defect _i_ by reaction _r_ at position _x<sub>j</sub>_ on the layer _l_ side, _f<sub>ijlr</sub>_, is given by a similar equation to Eq. (6),
+
+* _f<sub>ijlr<sub>_(_x_,_t_) = –&alpha;<sub>_il<sub>j</sub>r_</sub>_k_<sub>inter,_r_</sub> ( &Delta;_G<sup>0</sup><sub>r</sub>_ + &Sigma<sub>_i_, _j’_=_j_,_j_+1</sub>&alpha;<sub>_il<sub>j</sub>r_</sub>( _RT_ln(_c<sub>ij’</sub>_/[mol/cm<sup>3</sup>]) + _z<sub>i</sub>F_&phi;<sub>_j’_</sub> ) ) / _RT_ &emsp;&emsp;&emsp;&emsp;(7)
+
+Note that the unit of _k_<sub>inter,_r_</sub> (mol/cm<sup>2</sup>·s) is different from that of _k_<sub>intra,_r_</sub> (mol/cm<sup>3</sup>·s).
 
