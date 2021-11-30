@@ -16,7 +16,8 @@ where _I_ is the total current density, which is a setting parameter in **PoNPs*
 
 As for the second term on the right hand of Eq. (2), i.e., intra-layer reaction term, an intra-layer reaction _r_ is expressed by set **&alpha;**<sub>_r_</sub> of stoichiometric coefficients of all defect {&alpha;<sub>_ir_</sub>} (i = 1, …, _n_<sub>def</sub>), where _n_<sub>def</sub> is the number of defect species. In the present definition, reactants have a negative stoichiometric coefficient, while products have a positive coefficient. The reaction rate is assumed to be proportional to the Gibbs energy change of the reaction _r_, &Delta;_G_<sub>_r_</sub>, under the linear response approximation, expressed as follows:
 
-* [&part;_c_<sub>_i_</sub>/&part;_t_]<sub>_r_</sub> = –&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub>&Delta;_G<sub>r</sub>_/_RT_ = –&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub>&Sigma;<sub>_i_</sub>&alpha;<sub>_ir_</sub>_&#361;<sub>i</sub>_(_x_,_t_) / _RT_ = ––&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub> ( &Delta;_G<sup>0</sup><sub>r</sub>_ + &Sigma;<sub>_i_</sub>&alpha;<sub>_ir_</sub>(_RT_ ln(_c_<sub>_i_</sub>(_x_,_t_)/[mol/cm<sup>3</sup>]) + _z<sub>i</sub>F_&phi;(_x_,_t_) ) ) / _RT_&emsp;&emsp;&emsp;&emsp;(6)
+* [&part;_c_<sub>_i_</sub>/&part;_t_]<sub>_r_</sub> = –&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub>&Delta;_G<sub>r</sub>_/_RT_ = –&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub>&Sigma;<sub>_i_</sub>&alpha;<sub>_ir_</sub>_&#361;<sub>i</sub>_(_x_,_t_) / _RT_
+  = –&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub> ( &Delta;_G<sup>0</sup><sub>r</sub>_ + &Sigma;<sub>_i_</sub>&alpha;<sub>_ir_</sub>(_RT_ ln(_c_<sub>_i_</sub>(_x_,_t_)/[mol/cm<sup>3</sup>]) + _z<sub>i</sub>F_&phi;(_x_,_t_) ) ) / _RT_&emsp;&emsp;&emsp;&emsp;(6)
 
   (_R_: J/mol·K, _T_: K, &Delta;_G<sup>0</sup><sub>r</sub>_: J/mol, _c<sub>i</sub>_: mol/cm<sup>3</sup>, _k_<sub>intra,_r_</sub>: mol/cm<sup>3</sup>·s)
 
