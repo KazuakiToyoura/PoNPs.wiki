@@ -8,6 +8,17 @@ T. R. Brumleve and R. P. Buck, Numerical solution of the Nernst-Planck and Poiss
 
 ![PoNPs_image1](https://user-images.githubusercontent.com/93914342/143585220-3ca84206-21a6-49ce-a096-33890d899cf2.png)
 
+# Demo
+A steady state (constant current), a transition process from a steady state to another, and an impedance spectrum can be treated in **PoNPs**.
+
+* Time evolution of defect concentrations and electric potential 
+![profile](https://user-images.githubusercontent.com/93914342/142352821-9c66bdfb-6317-452a-8758-1bca05ddfb7e.gif)
+
+* Nyquist plot
+![impedance-1](https://user-images.githubusercontent.com/93914342/142379603-315a1925-762d-4cd2-b916-bfbf480d83fe.png)
+
+* Bode diagram
+![Bode-1](https://user-images.githubusercontent.com/93914342/142375814-73c40b34-6633-4530-bac9-6c0506c4485e.png)
 
 # Documentation
 ## Programming language
