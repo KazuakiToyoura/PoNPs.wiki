@@ -57,7 +57,7 @@ The time intervals at the last _n_dt_max_ steps are set to be _dt_max_. (_n_dt_m
 
 ## Line 4: Setting for impedance
 Even if calcType = time_evolution, this line cannot be skipped.
-### &delta;I [A/cm<sub>2</sub>]:
+### &delta;I [A/cm<sup>2</sup>]:
 Small current density as a perturbation for impedance simulations
 
 ### mkFreqGrid:
