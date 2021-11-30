@@ -70,6 +70,7 @@ Default names (comp.csv, defect.csv, layer.csv, reaction.csv, conc.csv, efield.c
 `python [PONPS_DIR]/ponps.py --comp comp.csv --defect defect.csv --layer layer.csv --reaction reaction.csv --conc conc.csv --efield efield.csv`
 
 ## Simulation examples
+Following examples can be downloaded from [the example directory](https://github.com/KazuakiToyoura/PoNPs/tree/master/examples) in the PoNPs repository.
 * ### [Example01](Example01)
   A steady state under the open circuit condition (Fuel cell)
 
