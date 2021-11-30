@@ -20,7 +20,7 @@ As for the second term on the right hand of Eq. (2), i.e., intra-layer reaction 
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&nbsp; = –&alpha;<sub>_ir_</sub>_k_<sub>intra,_r_</sub> ( &Delta;_G<sup>0</sup><sub>r</sub>_ + &Sigma;<sub>_i_</sub>&alpha;<sub>_ir_</sub>(_RT_ ln(_c_<sub>_i_</sub>(_x_,_t_)/[mol/cm<sup>3</sup>]) + _z<sub>i</sub>F_&phi;(_x_,_t_) ) ) / _RT_&emsp;&emsp;&emsp;&emsp;(6)
 
-  (_R_: J/mol·K, _T_: K, &Delta;_G<sup>0</sup><sub>r</sub>_: J/mol, _c<sub>i</sub>_: mol/cm<sup>3</sup>, _k_<sub>intra,_r_</sub>: mol/cm<sup>3</sup>·s)
+&emsp;&emsp;(_R_: J/mol·K, _T_: K, &Delta;_G<sup>0</sup><sub>r</sub>_: J/mol, _c<sub>i</sub>_: mol/cm<sup>3</sup>, _k_<sub>intra,_r_</sub>: mol/cm<sup>3</sup>·s)
 
 where _k_<sub>intra,_r_</sub> is the reaction rate, _&#361;<sub>i</sub>_(_x_,_t_) is the electrochemical potential of defect _i_. &Delta;_G<sup>0</sup><sub>r</sub>_ is the standard Gibbs energy change of reaction _r_, which is specified in **kJ/mol** in reaction.csv. For an intra-layer reaction, the electrochemical potential is equal to the chemical potential, because the reaction proceeds within single space elements at the same electric potential &phi;(_x_,_t_).
 For an inter-layer reaction, the reactants and products can exist in the left and right layers to the interface position _x<sub>j</sub>_. Therefore, the stoichiometric coefficients should be defined for the left and right layers, _l<sub>j</sub>_ and _l_<sub>_j_+1</sub>, which are given as **&alpha;**<sub>_lr_</sub> = {&alpha;<sub>_ilr_</sub>} (i = 1, …, _n_, _l_ = _l<sub>j</sub>_, _l_<sub>_j_+1</sub>). As a result, the flux of defect _i_ by reaction _r_ at position _x<sub>j</sub>_ on the layer _l_ side, _f<sub>ijlr</sub>_, is given by a similar equation to Eq. (6),
