@@ -1,4 +1,4 @@
-**PoNPs** is a numerical simulator for the one-dimensional Poisson-Nernst-Planck (1D-PNP) systems. This program numerically solves the 1D-PNP equations, to acquire the time dependences of defect concentration profiles and electric potential profile. The governing equations are the Nernst-Planck equation, the continuity equation, and Poisson’s equations as follows:
+**PoNPs** is a numerical simulator for the one-dimensional Poisson-Nernst-Planck (1D-PNP) systems. This program numerically solves the 1D-PNP equations, to acquire the time dependences of defect concentration profiles and electric potential profile. The governing equations are the Nernst-Planck equation, the continuity equation, and Poisson’s equation as follows:
 
 * _f<sub>i</sub>_(_x_,_t_) = –_D<sub>i</sub>_[&part;_c<sub>i</sub>_(_x_,_t_)/&part;_x_ – _z<sub>i</sub>c<sub>i</sub>_(_x_,_t_)(_F_/_RT_)_E_(_x_,_t_)] &emsp;&emsp;&emsp;&emsp;(1)
 
