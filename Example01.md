@@ -45,6 +45,4 @@ Three types of initial defect concentration profiles
 
 * **Input 3-_n_elem_**
 
-  Initial defect concentrations are interpolated using _c_<sub>L</sub> and _c_<sub>R</sub>.
-
-  The converged steady state is different from those by inputs1&2, meaning that the convergence depends on initial profiles!
+  Initial defect concentrations are linearly interpolated using _c_<sub>L</sub> and _c_<sub>R</sub>.
